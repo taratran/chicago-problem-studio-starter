@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChiGuide</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- TODO: Rename the app and change the tagline so it fits YOUR problem. -->
+  <header class="top">
+    <div class="logo">ChiGuide</div>
+    <p class="tagline">Find places around Chicago.</p>
+  </header>
+
+  <section class="controls">
+    <input id="search" type="text" placeholder="Search places">
+    <!-- The filter buttons are built from the categories in data.js -->
+    <div id="filters"></div>
+    <label class="fav-toggle"><input type="checkbox" id="only-favs"> Show only my favorites</label>
+  </section>
+
+  <main id="list" class="list"></main>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
